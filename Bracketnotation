@@ -1,0 +1,38 @@
+const moviesHollywood = [
+  ["Passion Of Christ", "Book Of Eli", "David"],  
+  ["Speed", "Enter the dragon", "Fast and furious"],   
+  ["Cliff Hanger", "Vertical Limit", "Hunger Games"] 
+];
+
+//Access and log all the elements in the array using bracket notation with numbers
+console.log(moviesHollywood[0][0]); // Passion Of Christ
+console.log(moviesHollywood[0][1]); // Book Of Eli
+console.log(moviesHollywood[0][2]); // David
+console.log(moviesHollywood[1][0]); // Speed
+console.log(moviesHollywood[1][1]); // Enter the dragon
+console.log(moviesHollywood[1][2]); // Fast and furious
+console.log(moviesHollywood[2][0]); // Cliff Hanger
+console.log(moviesHollywood[2][1]); // Vertical Limit
+console.log(moviesHollywood[2][2]); // Hunger Games
+ 
+//Access and log all elements using bracket notation with variables
+
+for (let i = 0; i < moviesHollywood.length; i++) {
+  for (let j = 0; j < moviesHollywood[i].length; j++) {
+    console.log(moviesHollywood[i][j]);
+  }
+}
+
+//Access and log all the elements in the array using bracket notation with variables as indices. Use the variables row and item.
+for (let row = 0; row < moviesHollywood.length; row++) {
+  for (let item = 0; item < moviesHollywood[row].length; item++) {
+    console.log("Movie:", moviesHollywood[row][item]);
+  }
+}
+
+//  Task 4: Loop that prints all items on the second shelf
+for (let k = 0; k < moviesHollywood[1].length; k++) {
+  console.log("Second Shelf Movie:", moviesHollywood[1][k]);
+}
+
+
